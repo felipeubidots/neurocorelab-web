@@ -1,7 +1,7 @@
 # neurocorelab-web
 
 One-page landing site for **NeuroCoreLab** — the product. The download button points to the
-public product repo: https://github.com/felipeubidots/neurocorelab
+public product repo: https://github.com/ftg-felipe/neurocorelab
 
 > Separate from the product repo on purpose: the product repo is what people clone/download,
 > so it stays clean; this repo is only the marketing page.
@@ -12,7 +12,7 @@ step, no dependencies.
 
 ## Deploy on Vercel
 Zero-config static site:
-1. In Vercel → **Add New → Project → Import** `felipeubidots/neurocorelab-web`.
+1. In Vercel → **Add New → Project → Import** `ftg-felipe/neurocorelab-web`.
 2. Framework preset: **Other** (static). Build command: none. Output dir: `/` (root).
 3. Deploy. Any push to `main` redeploys.
 
